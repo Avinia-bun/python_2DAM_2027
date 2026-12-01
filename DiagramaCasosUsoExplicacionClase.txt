@@ -1,0 +1,23 @@
+Casos uso boceto
+
+
+Gestión entradas - CRUD para las entradas en el apartado de diario
+Gestión cálculos - CRUD para guardar los cálculos en la lista, calcular raciones.
+
+Consultar calendario - Visualizar la media de cada día del mes y posibilidad de añadir marca de eventos.
+	Módulo funcional: Exportar a pdf (pertenece al calendario aunque no se haga desde esta ventana, no importa)
+
+Registrarse - pide usuario, nombre, edad, contraseña, y genero
+
+Iniciar sesión - pide usuario (no nombre) y contraseña.
+
+Recordar contraseña (extends de iniciar sesión)
+
+Gestión de perfil - Donde el usuario se edita los datos propios, cambiar la contraseña.
+
+Gestión alternativa - Donde el usuario indica el rango de glucosa, se cambian los temas, donde se realiza el export a pdf del calendario.
+
+Actor: El propio usuario
+
+
+
